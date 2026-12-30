@@ -25,4 +25,4 @@ jobs:
       contents: read
       security-events: write # Required to upload CodeQL SARIF results to GitHub Security
     # Branch @main — replace SHA after releasing .github repo with codeql.yaml v2.0.21
-    uses: PlayFaster/.github/.github/workflows/codeql.yaml@377ce919296f6c372f06b292649bc5682d28fa43
+    uses: PlayFaster/.github/.github/workflows/codeql.yaml@e312dfda270fb4a674ff8f0b21e1539fd3a92d16
